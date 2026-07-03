@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitCoach CN 高保真 UI 原型</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="theme-a">
+    <main class="prototype-shell">
+      <section class="prototype-toolbar" aria-label="原型风格切换">
+        <div>
+          <p class="toolbar-kicker">FitCoach CN</p>
+          <h1>健身 App 高保真原型</h1>
+        </div>
+        <div class="style-switcher" role="tablist" aria-label="选择视觉风格">
+          <button class="style-button is-active" type="button" data-theme="a">A 清爽专业</button>
+          <button class="style-button" type="button" data-theme="b">B 活力运动</button>
+          <button class="style-button" type="button" data-theme="c">C 极简数据</button>
+        </div>
+      </section>
+
+      <section class="phone" aria-label="iPhone 视口模拟">
+        <div class="status-bar" aria-hidden="true">
+          <span>9:41</span>
+          <span>5G  电量</span>
+        </div>
+        <div id="app" class="app-screen"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

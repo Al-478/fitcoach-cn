@@ -1,0 +1,51 @@
+# Xcode 构建产物
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode 用户本地状态
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# CocoaPods 和 Carthage，本项目未必使用，先忽略本地产物
+Pods/
+Carthage/Build/
+
+# macOS 本地文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows 本地文件
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 编辑器和临时文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志和环境变量
+*.log
+.env
+.env.*
+
+# 不要忽略这些项目核心文件：
+# .xcodeproj
+# .xcworkspace
+# .swift
+# .md
+# .json
