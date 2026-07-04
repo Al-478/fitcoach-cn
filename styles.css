@@ -71,8 +71,9 @@ button {
 
 .style-switcher {
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
-  max-width: 320px;
+  max-width: 360px;
 }
 
 .style-button {
@@ -156,6 +157,33 @@ button {
   justify-content: space-between;
   gap: 14px;
   margin-bottom: 16px;
+}
+
+.theme-ribbon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 36px;
+  margin: 0 0 14px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.25;
+}
+
+.theme-ribbon span {
+  color: var(--primary-strong);
+  font-weight: 850;
+  white-space: nowrap;
+}
+
+.theme-ribbon strong {
+  font-weight: 650;
+  text-align: right;
 }
 
 .eyebrow {
@@ -342,6 +370,28 @@ button {
   padding: 14px;
   color: var(--text);
   line-height: 1.45;
+}
+
+.signal-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.signal-strip span {
+  min-height: 42px;
+  display: grid;
+  place-items: center;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--muted);
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.25;
+  font-weight: 750;
 }
 
 .exercise-list {
@@ -808,6 +858,887 @@ button {
   color: var(--text);
 }
 
+.theme-d {
+  --page-bg: #e7eef2;
+  --phone-bg: #eef6f7;
+  --surface: #ffffff;
+  --surface-2: #e7f2f1;
+  --text: #14252c;
+  --muted: #60727a;
+  --line: #cbdde1;
+  --primary: #087f8c;
+  --primary-strong: #075f6a;
+  --accent: #a66cff;
+  --danger: #d84f62;
+  --shadow: 0 24px 64px rgba(12, 45, 56, 0.22);
+  --card-shadow: 0 12px 34px rgba(8, 74, 89, 0.1);
+}
+
+.theme-d .today-card,
+.theme-d .player-panel,
+.theme-d .chart-panel {
+  border-left: 5px solid var(--primary);
+}
+
+.theme-d .coach-note {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+  background: #f8f4ff;
+}
+
+.theme-d .theme-ribbon,
+.theme-d .signal-strip span {
+  background: #f9fcfd;
+}
+
+.theme-d .primary-button {
+  background: #0b7280;
+}
+
+.theme-d .round-index {
+  background: var(--accent);
+}
+
+.theme-e {
+  color-scheme: dark;
+  --page-bg: #100f0d;
+  --phone-bg: #0b0a09;
+  --surface: #171511;
+  --surface-2: #211d16;
+  --text: #f7f1df;
+  --muted: #b3a68b;
+  --line: #3b3326;
+  --primary: #d9aa45;
+  --primary-strong: #f0c76a;
+  --accent: #b54d32;
+  --danger: #ef6a4d;
+  --shadow: 0 26px 72px rgba(0, 0, 0, 0.48);
+  --card-shadow: 0 10px 0 rgba(217, 170, 69, 0.08);
+}
+
+.theme-e .phone {
+  border-color: #000000;
+}
+
+.theme-e .card,
+.theme-e .metric-tile,
+.theme-e .exercise-row,
+.theme-e .settings-row,
+.theme-e .day-card,
+.theme-e .coach-note,
+.theme-e .chart-panel,
+.theme-e .profile-head,
+.theme-e .subscription-band,
+.theme-e .player-panel,
+.theme-e .theme-ribbon,
+.theme-e .signal-strip span {
+  border-width: 2px;
+}
+
+.theme-e .screen-header h2,
+.theme-e .workout-title,
+.theme-e .exercise-title,
+.theme-e .timer-value {
+  font-family: Georgia, "Microsoft YaHei", serif;
+  font-weight: 900;
+}
+
+.theme-e .primary-button,
+.theme-e .round-index,
+.theme-e .avatar,
+.theme-e .done-button,
+.theme-e .nav-button.is-active span {
+  color: #14110c;
+}
+
+.theme-e .pill,
+.theme-e .tag,
+.theme-e .status-pill {
+  background: #2b2518;
+  color: var(--primary-strong);
+  border: 1px solid #5b4722;
+}
+
+.theme-e .primary-button {
+  box-shadow: inset 0 -3px 0 rgba(20, 17, 12, 0.42);
+}
+
+.theme-f {
+  --page-bg: #f3f0ec;
+  --phone-bg: #fffaf4;
+  --surface: #fffefd;
+  --surface-2: #f3eee7;
+  --text: #2b2925;
+  --muted: #7c746b;
+  --line: #eadfd2;
+  --primary: #5aa66a;
+  --primary-strong: #3f7d4f;
+  --accent: #e59f9a;
+  --danger: #c45f5f;
+  --shadow: 0 22px 58px rgba(94, 72, 48, 0.16);
+  --card-shadow: 0 8px 24px rgba(106, 86, 63, 0.06);
+  --radius: 14px;
+}
+
+.theme-f .phone {
+  border-color: #2d2b27;
+}
+
+.theme-f .page {
+  padding-top: 22px;
+}
+
+.theme-f .card,
+.theme-f .metric-tile,
+.theme-f .exercise-row,
+.theme-f .settings-row,
+.theme-f .day-card,
+.theme-f .coach-note,
+.theme-f .chart-panel,
+.theme-f .profile-head,
+.theme-f .subscription-band,
+.theme-f .player-panel,
+.theme-f .theme-ribbon,
+.theme-f .signal-strip span {
+  box-shadow: none;
+}
+
+.theme-f .workout-title {
+  font-size: 27px;
+}
+
+.theme-f .coach-note {
+  background: #fff3f1;
+  border-color: #efd0cc;
+}
+
+.theme-f .primary-button {
+  background: #4e9460;
+}
+
+.theme-f .round-index,
+.theme-f .avatar {
+  background: #e59f9a;
+}
+
+.theme-g {
+  --page-bg: #eef2ff;
+  --phone-bg: #f7f8ff;
+  --surface: #ffffff;
+  --surface-2: #ecebff;
+  --text: #16172a;
+  --muted: #656987;
+  --line: #d8dcff;
+  --primary: #6d5dfc;
+  --primary-strong: #5142dd;
+  --accent: #ffb000;
+  --danger: #ff5370;
+  --shadow: 0 24px 62px rgba(60, 64, 160, 0.23);
+  --card-shadow: 0 8px 0 rgba(109, 93, 252, 0.12);
+  --radius: 12px;
+}
+
+.theme-g .card,
+.theme-g .metric-tile,
+.theme-g .exercise-row,
+.theme-g .settings-row,
+.theme-g .day-card,
+.theme-g .coach-note,
+.theme-g .chart-panel,
+.theme-g .profile-head,
+.theme-g .subscription-band,
+.theme-g .player-panel,
+.theme-g .theme-ribbon,
+.theme-g .signal-strip span {
+  border-width: 2px;
+}
+
+.theme-g .theme-ribbon {
+  background: #fff7dd;
+  border-color: #ffd36a;
+}
+
+.theme-g .primary-button {
+  box-shadow: 0 5px 0 #4535bf;
+}
+
+.theme-g .round-index,
+.theme-g .avatar {
+  background: var(--accent);
+  color: #2a2100;
+}
+
+.theme-g .date-chip.is-selected,
+.theme-g .done-button,
+.theme-g .nav-button.is-active span {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #2a2100;
+}
+
+.theme-g .bar {
+  background: var(--accent);
+}
+
+.theme-g .signal-strip span {
+  color: var(--primary-strong);
+}
+
+.theme-h {
+  color-scheme: dark;
+  --page-bg: #090c0d;
+  --phone-bg: #070a0b;
+  --surface: #0d1214;
+  --surface-2: #11191c;
+  --text: #d8fff7;
+  --muted: #7ca79f;
+  --line: #21413e;
+  --primary: #36f4c3;
+  --primary-strong: #7dffde;
+  --accent: #6aa8ff;
+  --danger: #ff5f7a;
+  --shadow: 0 26px 76px rgba(0, 0, 0, 0.58);
+  --card-shadow: none;
+  --radius: 4px;
+}
+
+.theme-h .phone {
+  border-color: #020303;
+}
+
+.theme-h .screen-header h2,
+.theme-h .workout-title,
+.theme-h .exercise-title,
+.theme-h .metric-value,
+.theme-h .timer-value,
+.theme-h .day-date {
+  font-family: "Cascadia Mono", "Consolas", "Microsoft YaHei", monospace;
+}
+
+.theme-h .card,
+.theme-h .metric-tile,
+.theme-h .exercise-row,
+.theme-h .settings-row,
+.theme-h .day-card,
+.theme-h .coach-note,
+.theme-h .chart-panel,
+.theme-h .profile-head,
+.theme-h .subscription-band,
+.theme-h .player-panel,
+.theme-h .theme-ribbon,
+.theme-h .signal-strip span {
+  box-shadow: none;
+  background-image:
+    linear-gradient(rgba(54, 244, 195, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(54, 244, 195, 0.04) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.theme-h .primary-button,
+.theme-h .round-index,
+.theme-h .avatar,
+.theme-h .date-chip.is-selected,
+.theme-h .progress-fill,
+.theme-h .done-button,
+.theme-h .bar,
+.theme-h .nav-button.is-active span {
+  color: #06100e;
+}
+
+.theme-h .pill,
+.theme-h .tag,
+.theme-h .status-pill {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--primary-strong);
+}
+
+.theme-h .nav-button.is-active {
+  background: transparent;
+}
+
+.theme-h .line-dot {
+  box-shadow: 0 0 0 5px rgba(106, 168, 255, 0.14);
+}
+
+.ai-console,
+.coach-thread,
+.strength-board,
+.rack-list,
+.calm-hero,
+.wellness-path,
+.quest-card,
+.quest-map,
+.telemetry-hero,
+.terminal-panel,
+.dense-session,
+.visual-report,
+.profile-actions {
+  display: grid;
+  gap: 10px;
+}
+
+.ai-hero,
+.decision-grid article,
+.coach-thread p,
+.strength-board,
+.rack-list div,
+.calm-hero,
+.wellness-path article,
+.quest-card,
+.quest-map article,
+.telemetry-hero div,
+.terminal-panel,
+.dense-session,
+.layout-d-plan article,
+.layout-e-plan article,
+.layout-f-plan article,
+.layout-g-plan article,
+.layout-h-plan article,
+.focus-module,
+.sets-module,
+.rest-module,
+.data-d-summary article,
+.data-e-summary article,
+.data-f-summary article,
+.data-g-summary article,
+.data-h-summary article,
+.visual-report,
+.profile-d-hero,
+.profile-e-hero,
+.profile-f-hero,
+.profile-g-hero,
+.profile-h-hero,
+.profile-actions button {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.ai-hero {
+  min-height: 170px;
+  display: grid;
+  grid-template-columns: 1fr 86px;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+}
+
+.ai-hero h3,
+.strength-board h3,
+.calm-hero h3,
+.quest-card h3,
+.dense-session h3,
+.focus-module h3 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  line-height: 1.12;
+}
+
+.ai-hero p,
+.calm-hero p,
+.quest-card p,
+.dense-session p,
+.visual-report p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.ai-hero > span {
+  width: 78px;
+  height: 78px;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+  background: var(--primary);
+  color: #fff;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.decision-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.decision-grid article {
+  min-height: 112px;
+  padding: 12px;
+}
+
+.decision-grid strong,
+.decision-grid span,
+.telemetry-hero span,
+.telemetry-hero strong,
+.telemetry-hero small,
+.data-d-summary span,
+.data-e-summary span,
+.data-f-summary span,
+.data-g-summary span,
+.data-h-summary span {
+  display: block;
+}
+
+.decision-grid span {
+  margin: 8px 0 6px;
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.decision-grid p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.coach-thread p {
+  margin: 0;
+  padding: 12px;
+  line-height: 1.45;
+}
+
+.strength-board {
+  grid-template-columns: 118px 1fr;
+  align-items: stretch;
+  padding: 12px;
+}
+
+.plate-readout {
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: #16110a;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 4px;
+  min-height: 162px;
+}
+
+.plate-readout span,
+.plate-readout small {
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.plate-readout strong {
+  font-size: 32px;
+  font-variant-numeric: tabular-nums;
+}
+
+.strength-board article {
+  padding: 8px 0 8px 8px;
+}
+
+.iron-tags {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0 14px;
+}
+
+.iron-tags span {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--primary-strong);
+  font-weight: 900;
+}
+
+.rack-list div {
+  min-height: 58px;
+  display: grid;
+  grid-template-columns: 18px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+}
+
+.rack-list div span {
+  height: 36px;
+  border-radius: 999px;
+  background: var(--primary);
+}
+
+.rack-list em,
+.layout-d-plan em,
+.layout-e-plan em,
+.layout-f-plan em,
+.layout-g-plan em,
+.layout-h-plan em {
+  color: var(--muted);
+  font-size: 12px;
+  font-style: normal;
+}
+
+.calm-hero {
+  min-height: 230px;
+  align-content: end;
+  padding: 22px;
+}
+
+.wellness-path {
+  position: relative;
+}
+
+.wellness-path article {
+  min-height: 72px;
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  column-gap: 12px;
+  padding: 12px;
+}
+
+.wellness-path span,
+.quest-map span,
+.layout-d-plan > article > span,
+.layout-e-plan > article > span,
+.layout-f-plan > article > span,
+.layout-g-plan > article > span,
+.layout-h-plan > article > span {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 900;
+}
+
+.wellness-path p,
+.quest-map p,
+.layout-d-plan p,
+.layout-e-plan p,
+.layout-f-plan p,
+.layout-g-plan p,
+.layout-h-plan p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.quest-card {
+  min-height: 220px;
+  padding: 18px;
+}
+
+.level-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.level-row strong {
+  color: var(--primary-strong);
+  font-size: 24px;
+}
+
+.xp-track {
+  height: 14px;
+  margin: 12px 0 18px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.xp-track span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+
+.quest-map {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.quest-map article {
+  min-height: 112px;
+  padding: 12px;
+}
+
+.quest-map article.is-current {
+  border-color: var(--accent);
+  background: #fff8dc;
+}
+
+.telemetry-hero {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.telemetry-hero div {
+  min-height: 116px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 5px;
+  padding: 12px;
+}
+
+.telemetry-hero strong {
+  color: var(--primary-strong);
+  font-size: 25px;
+  font-variant-numeric: tabular-nums;
+}
+
+.terminal-panel {
+  padding: 14px;
+  font-family: "Cascadia Mono", "Consolas", "Microsoft YaHei", monospace;
+}
+
+.terminal-panel p {
+  margin: 0 0 8px;
+  color: var(--primary-strong);
+  font-size: 12px;
+}
+
+.dense-session {
+  padding: 16px;
+}
+
+.layout-d-plan,
+.layout-e-plan,
+.layout-f-plan,
+.layout-g-plan,
+.layout-h-plan,
+.player-d-layout,
+.player-e-layout,
+.player-f-layout,
+.player-g-layout,
+.player-h-layout,
+.data-d-summary,
+.data-e-summary,
+.data-f-summary,
+.data-g-summary,
+.data-h-summary {
+  display: grid;
+  gap: 10px;
+}
+
+.layout-d-plan article,
+.layout-e-plan article,
+.layout-f-plan article,
+.layout-g-plan article,
+.layout-h-plan article {
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+}
+
+.plan-main-action {
+  margin-top: 12px;
+}
+
+.focus-module {
+  min-height: 150px;
+  padding: 16px;
+}
+
+.sets-module {
+  padding: 10px;
+}
+
+.sets-module div {
+  display: grid;
+  grid-template-columns: 34px 1fr 1fr 72px;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  border-bottom: 1px solid var(--line);
+}
+
+.sets-module div:last-child {
+  border-bottom: 0;
+}
+
+.sets-module span {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-weight: 900;
+}
+
+.sets-module em {
+  color: var(--muted);
+  font-style: normal;
+}
+
+.sets-module button {
+  height: 34px;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: #fff;
+  font-weight: 850;
+}
+
+.rest-module {
+  min-height: 118px;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+}
+
+.rest-module span {
+  color: var(--muted);
+  font-weight: 750;
+}
+
+.rest-module strong {
+  font-size: 46px;
+  font-variant-numeric: tabular-nums;
+}
+
+.data-d-summary,
+.data-e-summary,
+.data-f-summary,
+.data-g-summary,
+.data-h-summary {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.data-d-summary article,
+.data-e-summary article,
+.data-f-summary article,
+.data-g-summary article,
+.data-h-summary article {
+  min-height: 104px;
+  padding: 12px;
+}
+
+.data-d-summary strong,
+.data-e-summary strong,
+.data-f-summary strong,
+.data-g-summary strong,
+.data-h-summary strong {
+  display: block;
+  margin: 8px 0 4px;
+  color: var(--primary-strong);
+  font-size: 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+.data-d-summary p,
+.data-e-summary p,
+.data-f-summary p,
+.data-g-summary p,
+.data-h-summary p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.visual-report {
+  margin-top: 12px;
+  padding: 14px;
+}
+
+.report-bars {
+  height: 150px;
+  display: flex;
+  align-items: end;
+  gap: 12px;
+}
+
+.report-bars span {
+  flex: 1;
+  border-radius: var(--radius) var(--radius) 2px 2px;
+  background: var(--primary);
+}
+
+.profile-d-hero,
+.profile-e-hero,
+.profile-f-hero,
+.profile-g-hero,
+.profile-h-hero {
+  min-height: 118px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.profile-d-hero h3,
+.profile-e-hero h3,
+.profile-f-hero h3,
+.profile-g-hero h3,
+.profile-h-hero h3 {
+  margin: 0 0 4px;
+}
+
+.profile-d-hero p,
+.profile-e-hero p,
+.profile-f-hero p,
+.profile-g-hero p,
+.profile-h-hero p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.profile-actions button {
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  text-align: left;
+}
+
+.profile-actions span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.theme-d .ai-console .primary-button {
+  margin-top: 2px;
+}
+
+.theme-e .sets-module button,
+.theme-e .wellness-path span,
+.theme-e .quest-map span,
+.theme-e .layout-e-plan > article > span {
+  color: #16110a;
+}
+
+.theme-f .calm-hero {
+  background: #fff7f1;
+  border-color: #ead8c7;
+}
+
+.theme-f .wellness-path span,
+.theme-f .sets-module button {
+  background: var(--accent);
+  color: #fff;
+}
+
+.theme-g .sets-module button {
+  background: var(--accent);
+  color: #2a2100;
+}
+
+.theme-h .sets-module button,
+.theme-h .wellness-path span,
+.theme-h .quest-map span,
+.theme-h .layout-h-plan > article > span {
+  color: #06100e;
+}
+
 @media (max-width: 860px) {
   .prototype-shell {
     display: flex;
@@ -827,7 +1758,7 @@ button {
   }
 
   .style-switcher {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     max-width: none;
     gap: 8px;
   }
@@ -852,6 +1783,33 @@ button {
 
   .player-actions {
     grid-template-columns: 1fr;
+  }
+
+  .signal-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .decision-grid,
+  .quest-map,
+  .telemetry-hero,
+  .data-d-summary,
+  .data-e-summary,
+  .data-f-summary,
+  .data-g-summary,
+  .data-h-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .strength-board {
+    grid-template-columns: 1fr;
+  }
+
+  .sets-module div {
+    grid-template-columns: 28px 1fr 1fr;
+  }
+
+  .sets-module button {
+    grid-column: 1 / -1;
   }
 
   .screen-header h2 {
