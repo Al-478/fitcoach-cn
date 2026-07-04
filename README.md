@@ -11,7 +11,7 @@
 | 阶段 | 状态 |
 | --- | --- |
 | 产品文档 | ✅ 已完成 |
-| Windows 开发 | 🔄 进行中（Sprint -1） |
+| Windows 开发 | ✅ Sprint 0-9 第一轮代码骨架已完成 |
 | 云 Mac 编译 | ⏳ 待启动 |
 | TestFlight | ⏳ 待启动 |
 | App Store 上线 | ⏳ 待启动 |
@@ -64,14 +64,15 @@
 
 ```text
 FitCoach/
-├── App/                # App 入口、路由、环境
-├── Features/           # Onboarding, Today, Plan, WorkoutPlayer,
+├── Sources/FitCoach/App/                # App 入口、路由、环境
+├── Sources/FitCoach/Features/           # Onboarding, Today, Plan, WorkoutPlayer,
 │                       #   ExerciseLibrary, Insights, Profile, Subscription
-├── Domain/             # Models, UseCases, Rules, Policies
-├── Data/               # SwiftData 模型, Repositories, 种子数据, 迁移
-├── Services/           # HealthKit, AI, PlanGeneration, Notification,
+├── Sources/FitCoach/Domain/             # Models
+├── Sources/FitCoach/Data/               # SwiftData 模型, Repositories, 种子数据
+├── Sources/FitCoach/Services/           # HealthKit, AI, PlanGeneration, Notification,
 │                       #   Subscription, Analytics
-├── DesignSystem/       # Components, Tokens, Modifiers
+├── Sources/FitCoach/DesignSystem/       # Components, Tokens, Modifiers
+├── Resources/          # Info.plist, StoreKit, 隐私政策、用户协议
 └── Tests/              # Unit, Integration, UI
 ```
 
@@ -135,9 +136,11 @@ git branch -a
 ```
 
 **云 Mac 上首次拉取后的操作：**
-1. 用 Xcode 打开 `.xcodeproj`（Sprint 0 创建）
-2. 配置 Signing & Capabilities
-3. 选择模拟器或真机，运行
+1. 安装 XcodeGen：`brew install xcodegen`
+2. 在项目根目录运行：`xcodegen generate`
+3. 用 Xcode 打开生成的 `FitCoach.xcodeproj`
+4. 配置 Signing & Capabilities
+5. 选择模拟器或真机，运行
 
 ---
 
@@ -156,17 +159,17 @@ git branch -a
 
 | Sprint | 周期 | 目标 |
 | --- | --- | --- |
-| Sprint -1 | 1-2 天 | 协作环境准备 ← **当前** |
-| Sprint 0 | 2-3 天 | Xcode 项目、基础架构、代码规范 |
-| Sprint 1 | 1 周 | Onboarding 和用户资料 |
-| Sprint 2 | 1 周 | 动作库和本地种子数据 |
-| Sprint 3 | 1 周 | 规则计划生成和今日页 |
-| Sprint 4 | 1 周 | 训练执行和训练总结 |
-| Sprint 5 | 1 周 | 数据看板和 Swift Charts |
-| Sprint 6 | 1 周 | HealthKit 接入 |
-| Sprint 7 | 1 周 | AI 教练和降级策略 |
-| Sprint 8 | 1 周 | StoreKit 订阅 |
-| Sprint 9 | 1 周 | 通知、分享、隐私和设置 |
+| Sprint -1 | 1-2 天 | 协作环境准备 |
+| Sprint 0 | 2-3 天 | XcodeGen 项目、基础架构、代码规范 ✅ |
+| Sprint 1 | 1 周 | Onboarding 和用户资料 ✅ |
+| Sprint 2 | 1 周 | 动作库和本地种子数据 ✅ |
+| Sprint 3 | 1 周 | 规则计划生成和今日页 ✅ |
+| Sprint 4 | 1 周 | 训练执行和训练总结 ✅ |
+| Sprint 5 | 1 周 | 数据看板和 Swift Charts ✅ |
+| Sprint 6 | 1 周 | HealthKit 接入草案 + Mock ✅ |
+| Sprint 7 | 1 周 | AI 教练和降级策略 ✅ |
+| Sprint 8 | 1 周 | StoreKit 订阅草案 + Mock ✅ |
+| Sprint 9 | 1 周 | 通知、分享、隐私和设置 ✅ |
 | Sprint 10 | 1-2 周 | 测试、适配、TestFlight |
 | Sprint 11 | 1 周 | App Store 审核材料与修复 |
 

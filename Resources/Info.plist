@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDisplayName</key>
+  <string>FitCoach CN</string>
+  <key>NSHealthShareUsageDescription</key>
+  <string>FitCoach CN 会读取步数、活动能量、心率和体重，用于展示健康摘要和给出更合适的训练建议。</string>
+  <key>NSHealthUpdateUsageDescription</key>
+  <string>FitCoach CN 会在你完成训练后写入训练记录，方便你在 Apple 健康中统一查看。</string>
+  <key>NSUserNotificationsUsageDescription</key>
+  <string>FitCoach CN 会发送训练提醒和计划更新提醒，你可以随时在设置中关闭。</string>
+  <key>UILaunchScreen</key>
+  <dict/>
+</dict>
+</plist>

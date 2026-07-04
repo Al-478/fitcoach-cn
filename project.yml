@@ -1,0 +1,57 @@
+name: FitCoach
+options:
+  bundleIdPrefix: cn.fitcoach
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  FitCoach:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Sources/FitCoach
+    resources:
+      - path: Resources
+        excludes:
+          - Info.plist
+    info:
+      path: Resources/Info.plist
+      properties:
+        CFBundleDisplayName: FitCoach CN
+        UILaunchScreen: {}
+        NSHealthShareUsageDescription: FitCoach CN 会读取步数、活动能量、心率和体重，用于展示健康摘要和给出更合适的训练建议。
+        NSHealthUpdateUsageDescription: FitCoach CN 会在你完成训练后写入训练记录，方便你在 Apple 健康中统一查看。
+        NSUserNotificationsUsageDescription: FitCoach CN 会发送训练提醒和计划更新提醒，你可以随时在设置中关闭。
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: cn.fitcoach.app
+        ENABLE_PREVIEWS: YES
+    dependencies:
+      - sdk: SwiftUI.framework
+      - sdk: SwiftData.framework
+      - sdk: Charts.framework
+      - sdk: HealthKit.framework
+      - sdk: StoreKit.framework
+      - sdk: UserNotifications.framework
+  FitCoachTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Tests/UnitTests
+    dependencies:
+      - target: FitCoach
+  FitCoachUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Tests/UITests
+    dependencies:
+      - target: FitCoach

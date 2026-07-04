@@ -44,10 +44,11 @@ FitCoach CN 项目文档导航。
 
 | 文档 | Sprint | 内容 |
 | --- | --- | --- |
-| 动作库种子数据.json | Sprint 2 | 80 个中文动作数据 |
-| 隐私政策.md | Sprint 9 | 隐私政策文案 |
-| 用户协议.md | Sprint 9 | 用户协议文案 |
-| 健康免责声明.md | Sprint 9 | 健康免责声明 |
+| `Sources/FitCoach/Data/SeedData/ExerciseSeedData.swift` | Sprint 2 | 80+ 个中文动作数据 |
+| `Resources/PrivacyPolicy.md` | Sprint 9 | 隐私政策文案 |
+| `Resources/TermsOfService.md` | Sprint 9 | 用户协议文案 |
+| `Resources/HealthDisclaimer.md` | Sprint 9 | 健康免责声明 |
+| `docs/MacVerificationChecklist.md` | Sprint 9 | 云 Mac 编译、权限、订阅和手动验证清单 |
 | TestFlight 测试清单.md | Sprint 10 | 手动测试步骤 |
 | App Store 上线清单.md | Sprint 11 | 审核材料和步骤 |
 
@@ -81,7 +82,9 @@ FitCoach CN 项目文档导航。
 ```bash
 git clone https://github.com/Al-478/fitcoach-cn.git
 cd fitcoach-cn
-open FitCoach.xcodeproj   # Sprint 0 创建
+brew install xcodegen
+xcodegen generate
+open FitCoach.xcodeproj
 ```
 
 ### 4. Xcode 工程配置
@@ -144,18 +147,10 @@ open FitCoach.xcodeproj   # Sprint 0 创建
 在终端运行以下命令验证：
 
 ```bash
-# 清理编译
-xcodebuild clean build \
-  -project FitCoach.xcodeproj \
-  -scheme FitCoach \
-  -destination 'platform=iOS Simulator,name=iPhone 16' \
-  -configuration Debug
-
-# 运行单元测试
-xcodebuild test \
-  -project FitCoach.xcodeproj \
-  -scheme FitCoach \
-  -destination 'platform=iOS Simulator,name=iPhone 16'
+xcodegen generate
+xcodebuild -scheme FitCoach -destination 'platform=iOS Simulator,name=iPhone 15' build
+xcodebuild -scheme FitCoachTests -destination 'platform=iOS Simulator,name=iPhone 15' test
+xcodebuild -scheme FitCoachUITests -destination 'platform=iOS Simulator,name=iPhone 15' test
 ```
 
 ### 10. 权限文案汇总

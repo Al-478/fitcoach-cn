@@ -1,0 +1,73 @@
+{
+  "identifier" : "fitcoach-local-storekit",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_applicationInternalID" : "fitcoach-cn-local",
+    "_developerTeamID" : "TEAMID",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 741398400,
+    "_locale" : "zh_CN",
+    "_storefront" : "CHN"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "fitcoach-pro-group",
+      "localizations" : [
+        {
+          "description" : "FitCoach Pro",
+          "displayName" : "FitCoach Pro",
+          "locale" : "zh_CN"
+        }
+      ],
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "18.00",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "fitcoach.pro.monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "解锁 AI 周计划、深度复盘和 HealthKit 趋势分析。",
+              "displayName" : "Pro 月订阅",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "fitcoach.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "fitcoach-pro-group",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "128.00",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "fitcoach.pro.yearly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "解锁 AI 周计划、深度复盘和 HealthKit 趋势分析。",
+              "displayName" : "Pro 年订阅",
+              "locale" : "zh_CN"
+            }
+          ],
+          "productID" : "fitcoach.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Pro Yearly",
+          "subscriptionGroupID" : "fitcoach-pro-group",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
